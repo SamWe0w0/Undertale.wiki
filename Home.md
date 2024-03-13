@@ -1,1 +1,4 @@
-Welcome to the Undertale wiki!
+## Iz Undertale Time!
+
+![Us](https://github.com/SamWe0w0/Undertale/assets/163360241/48a49ba7-a1ae-4166-932e-9a119531b7d1)
+
