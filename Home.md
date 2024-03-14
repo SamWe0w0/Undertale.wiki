@@ -5,4 +5,4 @@
 
 ### Pages:
 Our [Lore](https://github.com/SamWe0w0/Undertale/wiki/Lore) <br>
-Our [Powers](https://github.com/SamWe0w0/Undertale/wiki/Powers)
+Our [Sonas](https://github.com/SamWe0w0/Undertale/wiki/Powers)
