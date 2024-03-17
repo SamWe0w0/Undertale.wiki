@@ -10,3 +10,5 @@
 ## Genocide Run
 
 In the end, there is a fight between Sam and AJ. 
+
+Note: dude wears a dif outfit during MTT fight
